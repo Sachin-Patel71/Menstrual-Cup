@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gray background circle -->
+    <item>
+        <shape android:shape="ring"
+            android:thickness="10dp"
+            android:useLevel="false">
+            <solid android:color="#1AFFFFFF" />
+        </shape>
+    </item>
+    <!-- Progress circle -->
+    <item>
+        <rotate
+            android:fromDegrees="270"
+            android:toDegrees="270">
+            <shape
+                android:shape="ring"
+                android:thickness="10dp"
+                android:useLevel="true">
+                <gradient
+                    android:startColor="@color/pink_accent"
+                    android:endColor="@color/pink_light"
+                    android:type="sweep" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

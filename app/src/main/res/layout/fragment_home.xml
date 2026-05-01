@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_2xl">
+
+        <!-- Header Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/space_2xl"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvGreeting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hello,"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.BodySmall" />
+
+                <TextView
+                    android:id="@+id/tvUserName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="User 🌸"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.Headline" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target">
+
+                <ImageButton
+                    android:id="@+id/btnBell"
+                    android:layout_width="@dimen/touch_target"
+                    android:layout_height="@dimen/touch_target"
+                    android:background="@drawable/bg_card"
+                    android:src="@drawable/ic_bell"
+                    android:scaleType="center"
+                    android:contentDescription="Notifications" />
+
+                <TextView
+                    android:id="@+id/tvNotifBadge"
+                    android:layout_width="@dimen/space_xl"
+                    android:layout_height="@dimen/space_xl"
+                    android:layout_gravity="top|end"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginEnd="2dp"
+                    android:background="@drawable/bg_badge"
+                    android:gravity="center"
+                    android:text="0"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_caption"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/notificationContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="@dimen/space_lg" />
+
+        <!-- Professional Cycle Circle -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_marginBottom="@dimen/space_2xl">
+
+            <ProgressBar
+                android:id="@+id/cycleProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="264dp"
+                android:layout_height="264dp"
+                android:layout_gravity="center"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="65"
+                android:progressDrawable="@drawable/bg_cycle_circle" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvPhaseName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LUTEAL PHASE"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.Caption"
+                    android:letterSpacing="0.1"
+                    android:textColor="@color/purple_light"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvCountdownNumber"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="--"
+                    android:textSize="72sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    android:id="@+id/tvCountdownLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="days to go"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.BodySmall" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Great Habit Card (Shown after ending period with cup) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardGreatHabit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/radius_xl"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#1A22c55e"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/success_green"
+            android:layout_marginBottom="@dimen/space_2xl"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_2xl">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+                    
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Great Habit! ✨"
+                        android:textAppearance="@style/TextAppearance.MenstrualCup.Title"
+                        android:textStyle="bold"
+                        android:textColor="@color/success_green" />
+
+                    <ImageButton
+                        android:id="@+id/btnDismissHabitCard"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@android:drawable/ic_menu_close_clear_cancel"
+                        app:tint="@color/success_green" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Using your menstrual cup is a sustainable choice. Remember to deep-clean and sterilize it before storing it for next month!"
+                    android:textSize="@dimen/text_body_small"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="@dimen/space_sm"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Daily Health Insight Card (M3 Tonal Palette & Elevation) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardDailyInsight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/radius_xl"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="@color/pink_primary_container"
+            app:strokeWidth="0dp"
+            android:layout_marginBottom="@dimen/space_lg">
+            
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_2xl"
+                android:background="@android:color/transparent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✨ TODAY'S INSIGHT"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.Caption"
+                    android:textStyle="bold"
+                    android:textColor="@color/pink_on_primary_container"
+                    android:letterSpacing="0.1" />
+
+                <TextView
+                    android:id="@+id/tvInsightTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Boost Your Energy"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.Title"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="@dimen/space_sm" />
+
+                <TextView
+                    android:id="@+id/tvInsightDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="You are in your Follicular phase. Rising estrogen levels may give you an extra energy boost today!"
+                    android:textSize="@dimen/text_body_small"
+                    android:textColor="@color/pink_on_primary_container"
+                    android:layout_marginTop="@dimen/space_sm"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Help & Support Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardHelpSupport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/radius_xl"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="@color/card_bg"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_border"
+            android:layout_marginBottom="@dimen/space_lg"
+            android:clickable="true"
+            android:focusable="true">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="@dimen/space_2xl">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🆘"
+                    android:textSize="32sp"
+                    android:layout_marginEnd="@dimen/space_lg" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Need Help?"
+                        android:textAppearance="@style/TextAppearance.MenstrualCup.Title"
+                        android:textColor="@color/white" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Contact a doctor or see FAQs"
+                        android:textAppearance="@style/TextAppearance.MenstrualCup.BodySmall"
+                        android:textColor="@color/purple_light" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Dynamic Content Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/space_lg">
+
+            <!-- Badge Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:cardCornerRadius="@dimen/radius_md"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                android:layout_marginEnd="@dimen/space_sm">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="@dimen/space_lg">
+                    
+                    <TextView
+                        android:id="@+id/tvBadgeIcon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🌱"
+                        android:textSize="32sp"/>
+
+                    <TextView
+                        android:id="@+id/tvBadgeName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Novice"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:layout_marginTop="@dimen/space_xs"/>
+                        
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cup Status"
+                        android:textSize="@dimen/text_caption"
+                        android:textColor="@color/purple_light"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Impact Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:cardCornerRadius="@dimen/radius_md"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                android:layout_marginStart="@dimen/space_sm">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="@dimen/space_lg">
+                    
+                    <TextView
+                        android:id="@+id/tvImpactValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🌍"
+                        android:textSize="32sp"
+                        android:layout_marginBottom="@dimen/space_xs"/>
+                        
+                    <TextView
+                        android:id="@+id/tvImpactSub"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Loading..."
+                        android:gravity="center"
+                        android:textSize="@dimen/text_caption"
+                        android:textColor="#81C784"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPeerSupport"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/input_height"
+            android:text="Community Support 💬"
+            android:textAllCaps="false"
+            android:textSize="@dimen/text_body"
+            android:textStyle="bold"
+            android:textColor="@color/pink_primary"
+            android:backgroundTint="#FCE4EC"
+            android:layout_marginBottom="@dimen/space_2xl"
+            app:cornerRadius="@dimen/radius_md"
+            app:icon="@android:drawable/ic_menu_help"
+            app:iconTint="@color/pink_primary" />
+
+
+
+        <!-- Log Period Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogPeriod"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/input_height"
+            android:text="Log Period Started Today"
+            android:textAllCaps="false"
+            android:textSize="@dimen/text_body"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/pink_accent"
+            android:layout_marginBottom="@dimen/space_2xl"
+            app:cornerRadius="@dimen/radius_md" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEndPeriod"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/input_height"
+            android:text="Period Ended Today"
+            android:textAllCaps="false"
+            android:textSize="@dimen/text_body"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="#4ade80"
+            android:layout_marginBottom="@dimen/space_2xl"
+            android:visibility="gone"
+            app:cornerRadius="@dimen/radius_md" />
+
+        <!-- Info Cards Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/space_2xl">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:cardCornerRadius="@dimen/radius_md"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                android:layout_marginEnd="@dimen/space_sm">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="@dimen/space_2xl">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🔄"
+                        android:textSize="28sp"
+                        android:layout_marginBottom="@dimen/space_sm" />
+
+                    <TextView
+                        android:id="@+id/tvCycleDuration"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:textAppearance="@style/TextAppearance.MenstrualCup.Title"
+                        android:textStyle="bold"
+                        android:textColor="@color/white" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cycle Days"
+                        android:textAppearance="@style/TextAppearance.MenstrualCup.Caption"
+                        android:textColor="@color/purple_light" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:cardCornerRadius="@dimen/radius_md"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                android:layout_marginStart="@dimen/space_sm">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="@dimen/space_2xl">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📅"
+                        android:textSize="28sp"
+                        android:layout_marginBottom="@dimen/space_sm" />
+
+                    <TextView
+                        android:id="@+id/tvLastPeriod"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="--"
+                        android:textAppearance="@style/TextAppearance.MenstrualCup.Title"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Last Period"
+                        android:textAppearance="@style/TextAppearance.MenstrualCup.Caption"
+                        android:textColor="@color/purple_light" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Menstrual Cup App</string>
+    <string-array name="forum_categories">
+        <item>General Discussion</item>
+        <item>First Time Basics</item>
+        <item>Troubleshooting Leaks</item>
+        <item>Cleaning &amp; Sterilization</item>
+        <item>Medical Questions</item>
+    </string-array>
+</resources>

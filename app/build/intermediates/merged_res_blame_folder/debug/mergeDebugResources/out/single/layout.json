@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_troubleshooting.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_troubleshooting.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-41:/layout/fragment_tools.xml",
+        "source": "com.menstrualcup.app-main-44:/layout/fragment_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_pin_lock.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_pin_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\item_clip.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\item_clip.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\item_notification.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_history.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\item_video.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\item_video.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\item_history.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\item_forum_reply.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\item_forum_reply.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_cervix_guide.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_cervix_guide.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_signup.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\dialog_ask_question.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\dialog_ask_question.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-41:/layout/activity_help.xml",
+        "source": "com.menstrualcup.app-main-44:/layout/activity_help.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\dialog_log_symptoms.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\dialog_log_symptoms.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_cup_history.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_cup_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\dialog_end_period.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\dialog_end_period.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_cycle_analysis.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_cycle_analysis.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_peer_support.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_peer_support.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_query.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_query.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\item_cup_history.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\item_cup_history.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-41:/layout/fragment_home.xml",
+        "source": "com.menstrualcup.app-main-44:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\fragment_tools.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\fragment_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_player.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_player.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\item_forum_post.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\item_forum_post.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\dialog_forum_replies.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\dialog_forum_replies.xml"
+    },
+    {
+        "merged": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-mergeDebugResources-41:\\layout\\activity_cup_feedback.xml",
+        "source": "C:\\Users\\rajes\\.gradle\\daemon\\8.7\\com.menstrualcup.app-main-44:\\layout\\activity_cup_feedback.xml"
+    }
+]

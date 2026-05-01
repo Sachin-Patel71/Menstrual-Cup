@@ -1,0 +1,79 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 49,
+    "dDurationMs": 5891,
+    "segs": [ {
+      "utf8": "After your cycle, you’ll want to give your\ncup a more thorough cleaning before storing it for your next period."
+    } ]
+  }, {
+    "tStartMs": 5940,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "Start by washing your cup with hot water and\nmild soap or our Saalt Cup wash."
+    } ]
+  }, {
+    "tStartMs": 11120,
+    "dDurationMs": 3899,
+    "segs": [ {
+      "utf8": "Avoid strong cleaners that could irritate\nyour skin or leave behind a residue."
+    } ]
+  }, {
+    "tStartMs": 15019,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "To fully disinfect your cup between cycles,\nboil your cup in water for 4-5 minutes"
+    } ]
+  }, {
+    "tStartMs": 20069,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "(but no more than 7)."
+    } ]
+  }, {
+    "tStartMs": 21939,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "Use tongs or a wire whisk to ensure the cup\ndoesn’t touch the bottom of the pot."
+    } ]
+  }, {
+    "tStartMs": 26199,
+    "dDurationMs": 6270,
+    "segs": [ {
+      "utf8": "Another option for sanitizing your cup is\nto wipe it down with a soft rag and 70% isopropyl alcohol."
+    } ]
+  }, {
+    "tStartMs": 32469,
+    "dDurationMs": 2531,
+    "segs": [ {
+      "utf8": "Be sure to let it air dry before storing."
+    } ]
+  }, {
+    "tStartMs": 35000,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "After you’ve cleaned your cup and let it dry,"
+    } ]
+  }, {
+    "tStartMs": 38000,
+    "dDurationMs": 3856,
+    "segs": [ {
+      "utf8": "you can store it in your Saalt bag or another breathable fabric bag."
+    } ]
+  }, {
+    "tStartMs": 41856,
+    "dDurationMs": 3144,
+    "segs": [ {
+      "utf8": "Never use a plastic bag or an airtight container\nfor storage."
+    } ]
+  } ]
+}

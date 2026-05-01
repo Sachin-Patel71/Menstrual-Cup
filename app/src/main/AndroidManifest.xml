@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MenstrualCupApp"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name="com.menstrualcup.app.ui.auth.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.menstrualcup.app.ui.auth.SignupActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.auth.PinLockActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.HomeActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.HistoryActivity"
+            android:label="Cycle History"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.CervixGuideActivity"
+            android:label="Cervix Guide"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.CycleAnalysisActivity"
+            android:label="Cycle Analysis"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.TroubleshootingActivity"
+            android:label="Cup Troubleshooting"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.HelpActivity"
+            android:label="Help &amp; Support"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.CupFeedbackActivity"
+            android:label="Cup Feedback"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.CupHistoryActivity"
+            android:label="Cup Survey History"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.home.PeerSupportActivity"
+            android:label="Peer Support"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.query.QueryActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.menstrualcup.app.ui.query.PlayerActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+</manifest>

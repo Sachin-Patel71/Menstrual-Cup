@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="#1E1E1E"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="14 Apr 2026"
+            android:textSize="14sp"
+            android:textColor="#AAAAAA"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Insertion:"
+                android:textColor="#E0E0E0"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvInsertion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Easy 🙂"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Removal:"
+                android:textColor="#E0E0E0"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvRemoval"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Difficult 😟"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Comfort:"
+                android:textColor="#E0E0E0"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvComfort"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Very Comfortable 😍"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvIssues"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Issues: None"
+            android:textColor="#FFB74D"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            android:textStyle="italic"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

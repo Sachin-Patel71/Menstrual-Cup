@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-33:/layout/item_video.xml",
+        "source": "com.menstrualcup.app-main-36:/layout/item_video.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-33:/layout/activity_query.xml",
+        "source": "com.menstrualcup.app-main-36:/layout/activity_query.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-33:/layout/item_notification.xml",
+        "source": "com.menstrualcup.app-main-36:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-33:/layout/activity_login.xml",
+        "source": "com.menstrualcup.app-main-36:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-33:/layout/item_clip.xml",
+        "source": "com.menstrualcup.app-main-36:/layout/item_clip.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-33:/layout/activity_signup.xml",
+        "source": "com.menstrualcup.app-main-36:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.menstrualcup.app-mergeDebugResources-33:/layout/activity_home.xml",
+        "source": "com.menstrualcup.app-main-36:/layout/activity_home.xml"
+    }
+]

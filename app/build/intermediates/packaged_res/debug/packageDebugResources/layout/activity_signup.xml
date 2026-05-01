@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_primary"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_3xl">
+
+        <ImageView
+            android:layout_width="84dp"
+            android:layout_height="84dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/space_2xl"
+            android:contentDescription="App icon"
+            android:src="@drawable/ic_app_icon" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Account"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/space_md"
+            android:textAppearance="@style/TextAppearance.MenstrualCup.Headline" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign up to get started"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/space_sm"
+            android:layout_marginBottom="@dimen/space_3xl"
+            android:textAppearance="@style/TextAppearance.MenstrualCup.BodySmall" />
+
+        <!-- Error -->
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:padding="@dimen/space_md"
+            android:textColor="@color/error_red"
+            android:textSize="@dimen/text_body_small"
+            android:textAlignment="center"
+            android:visibility="gone"
+            android:layout_marginBottom="@dimen/space_lg" />
+
+        <!-- Name -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_md"
+            style="@style/Widget.MenstrualCup.AuthInput">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:hint="👤 Full Name"
+                android:inputType="textPersonName"
+                style="@style/Widget.MenstrualCup.AuthInputText" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Email -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_md"
+            style="@style/Widget.MenstrualCup.AuthInput">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:hint="📧 Email"
+                android:inputType="textEmailAddress"
+                style="@style/Widget.MenstrualCup.AuthInputText" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Password -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_md"
+            app:passwordToggleEnabled="true"
+            style="@style/Widget.MenstrualCup.AuthInput">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:hint="🔒 Password (min 6 chars)"
+                android:inputType="textPassword"
+                style="@style/Widget.MenstrualCup.AuthInputText" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Age -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_md"
+            style="@style/Widget.MenstrualCup.AuthInput">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etAge"
+                android:layout_width="match_parent"
+                android:hint="🎂 Age (10–60)"
+                android:inputType="number"
+                style="@style/Widget.MenstrualCup.AuthInputText" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Last Period Date -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilLastPeriod"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_md"
+            style="@style/Widget.MenstrualCup.AuthInput">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etLastPeriod"
+                android:layout_width="match_parent"
+                android:hint="📅 Last Period Date"
+                android:focusable="false"
+                android:clickable="true"
+                android:cursorVisible="false"
+                style="@style/Widget.MenstrualCup.AuthInputText" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Average Period Length -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPeriodLength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_md"
+            style="@style/Widget.MenstrualCup.AuthInput">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPeriodLength"
+                android:layout_width="match_parent"
+                android:hint="🩸 Avg Period Length (3–10 days)"
+                android:inputType="number"
+                android:text="5"
+                style="@style/Widget.MenstrualCup.AuthInputText" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Cycle Duration -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilCycleDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_2xl"
+            style="@style/Widget.MenstrualCup.AuthInput">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etCycleDuration"
+                android:layout_width="match_parent"
+                android:hint="🔄 Cycle Duration (15–45 days)"
+                android:inputType="number"
+                android:text="28"
+                style="@style/Widget.MenstrualCup.AuthInputText" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp"
+            android:indeterminateTint="@color/pink_accent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSignup"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/input_height"
+            android:text="Sign Up"
+            style="@style/PrimaryButton" />
+
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Login"
+            android:textColor="@color/pink_accent"
+            android:textSize="@dimen/text_body_small"
+            android:layout_marginTop="@dimen/space_lg"
+            android:layout_marginBottom="@dimen/space_xl"
+            android:padding="@dimen/space_sm"
+            android:layout_gravity="center" />
+
+    </LinearLayout>
+</ScrollView>

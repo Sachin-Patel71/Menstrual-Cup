@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient_primary">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="40dp"
+        android:paddingHorizontal="@dimen/space_2xl"
+        android:paddingBottom="@dimen/space_lg">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/bg_card"
+                android:src="@android:drawable/ic_menu_revert"
+                android:scaleType="center"
+                android:contentDescription="Back"
+                android:layout_marginEnd="@dimen/space_md" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎙️ Voice Search"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.Title" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Speak or type to search YouTube videos"
+                    android:textAppearance="@style/TextAppearance.MenstrualCup.BodySmall"
+                    android:layout_marginTop="@dimen/space_xs" />
+            </LinearLayout>
+
+            <!-- Language Toggle -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLangToggle"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🇺🇸 EN"
+                android:textSize="@dimen/text_caption"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/card_bg"
+                app:cornerRadius="@dimen/radius_sm"
+                android:paddingHorizontal="@dimen/space_md" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Search Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_search_input"
+        android:layout_marginHorizontal="@dimen/space_2xl"
+        android:layout_marginBottom="@dimen/space_lg"
+        android:paddingStart="@dimen/space_lg"
+        android:paddingEnd="6dp">
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:hint="Type or tap 🎙️ to speak..."
+            android:textColorHint="@color/text_secondary"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_body"
+            android:background="@android:color/transparent"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:singleLine="true" />
+
+        <!-- Clear Button -->
+        <ImageButton
+            android:id="@+id/btnClear"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:scaleType="center"
+            android:contentDescription="Clear"
+            android:visibility="gone" />
+
+        <!-- Search Button -->
+        <ImageButton
+            android:id="@+id/btnSearch"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="@drawable/bg_card"
+            android:src="@android:drawable/ic_menu_search"
+            android:scaleType="center"
+            android:contentDescription="Search"
+            android:visibility="gone"
+            android:layout_marginStart="2dp" />
+
+        <!-- Mic Button -->
+        <ImageButton
+            android:id="@+id/btnMic"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="@drawable/bg_mic_inactive"
+            android:src="@android:drawable/ic_btn_speak_now"
+            android:scaleType="center"
+            android:contentDescription="Voice input"
+            android:layout_marginStart="@dimen/space_xs" />
+    </LinearLayout>
+
+    <!-- Listening Indicator -->
+    <LinearLayout
+        android:id="@+id/listeningIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingVertical="@dimen/space_xl"
+        android:visibility="gone">
+
+        <View
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_mic_active"
+            android:layout_marginBottom="@dimen/space_md" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎤 Listening... Speak now!"
+            android:textAppearance="@style/TextAppearance.MenstrualCup.Title"
+            android:textStyle="bold"
+            android:textColor="@color/pink_accent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap 🛑 to stop"
+            android:textAppearance="@style/TextAppearance.MenstrualCup.BodySmall"
+            android:layout_marginTop="6dp" />
+    </LinearLayout>
+
+    <!-- Error -->
+    <TextView
+        android:id="@+id/tvError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/space_2xl"
+        android:background="@drawable/bg_card"
+        android:padding="@dimen/space_md"
+        android:textSize="@dimen/text_body_small"
+        android:textStyle="bold"
+        android:textColor="#fca5a5"
+        android:textAlignment="center"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/space_md" />
+
+    <!-- Loading -->
+    <LinearLayout
+        android:id="@+id/loadingContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="40dp"
+        android:visibility="gone">
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminateTint="@color/pink_accent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Searching YouTube..."
+            android:textAppearance="@style/TextAppearance.MenstrualCup.Body"
+            android:layout_marginTop="@dimen/space_lg" />
+    </LinearLayout>
+
+    <!-- Summary Generation Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardGenerateSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="@dimen/radius_md"
+        app:cardBackgroundColor="@color/card_bg"
+        android:layout_marginHorizontal="@dimen/space_2xl"
+        android:layout_marginBottom="@dimen/space_lg"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_lg"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✨ Professional AI Summary"
+                android:textColor="@color/pink_accent"
+                android:textStyle="bold"
+                android:textAppearance="@style/TextAppearance.MenstrualCup.Body"
+                android:layout_marginBottom="@dimen/space_sm"/>
+
+            <TextView
+                android:id="@+id/tvSummaryStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Let our backend merge the most relevant high-quality clips for you into one video."
+                android:textColor="@color/purple_light"
+                android:textSize="@dimen/text_body_small"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/space_lg"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGenerateVideo"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:text="Generate High-Quality Video"
+                android:textAllCaps="false"
+                app:cornerRadius="@dimen/radius_sm"
+                android:backgroundTint="@color/pink_accent"/>
+
+            <ProgressBar
+                android:id="@+id/pbSummary"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_sm"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Results Header -->
+    <LinearLayout
+        android:id="@+id/resultsHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/space_2xl"
+        android:layout_marginBottom="@dimen/space_sm"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvResultsCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@+id/tvResultsQuery"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/text_body_small"
+            android:textColor="@color/purple_light"
+            android:textStyle="italic"
+            android:layout_marginTop="@dimen/space_xs" />
+    </LinearLayout>
+
+    <!-- Video Results -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvVideos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="18dp"
+        android:paddingBottom="40dp"
+        android:clipToPadding="false" />
+
+    <!-- Empty State -->
+    <LinearLayout
+        android:id="@+id/emptyState"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="40dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎙️"
+            android:textSize="64sp"
+            android:alpha="0.8"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Voice-Powered YouTube Search"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap the microphone button and speak your question to search YouTube videos instantly."
+            android:textSize="@dimen/text_body"
+            android:textColor="@color/purple_light"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡 Try saying: &quot;How to use menstrual cup&quot;"
+            android:textSize="@dimen/text_body_small"
+            android:textStyle="bold"
+            android:textColor="@color/pink_accent"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/space_lg" />
+    </LinearLayout>
+
+</LinearLayout>

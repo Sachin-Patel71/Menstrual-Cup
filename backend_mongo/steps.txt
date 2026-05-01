@@ -1,0 +1,92 @@
+HOW TO RUN THIS APPLICATION
+
+This guide provides step-by-step instructions to set up and run the complete Menstrual Cup Awareness App, including the Android frontend and the Node.js backend.
+
+Follow these steps in order. All commands for the backend can be run from the 'Terminal' window inside Android Studio.
+
+
+PART 1: INSTALL REQUIRED SOFTWARE
+
+You need to install three main pieces of software on your computer.
+
+1.  **Android Studio (for the Android App)**
+    -   Download and install it from the official website: https://developer.android.com/studio
+    -   During setup, make sure to install the Android SDK and an emulator if you don't have a physical Android device for testing.
+
+2.  **Node.js (for the Backend Server)**
+    -   Download and install the "LTS" (Long Term Support) version from here: https://nodejs.org/
+    -   This will also install 'npm', which is the Node Package Manager.
+
+3.  **MongoDB (for the Database)**
+    -   Download and install MongoDB Community Server: https://www.mongodb.com/try/download/community
+    -   Follow the installation guide for your operating system.
+    -   After installation, make sure the MongoDB service is running in the background.
+
+
+PART 2: SET UP THE BACKEND SERVER
+
+The backend is the brain of the application that the Android app talks to.
+
+1.  **Open the Project in Android Studio**:
+    -   Start Android Studio.
+    -   Click on "Open" and navigate to the main project folder (the one that contains the Android app code and the `backend_mongo` folder).
+
+2.  **Open the Terminal**:
+    -   Inside Android Studio, at the bottom of the window, click on the "Terminal" tab.
+
+3.  **Navigate to the Backend Folder**:
+    -   In the terminal, type the following command and press Enter:
+        `cd backend_mongo`
+
+4.  **Install Backend Dependencies**:
+    -   This command downloads all the code libraries the backend needs.
+    -   Type this command and press Enter. It might take a few minutes.
+        `npm install`
+
+5.  **Configure the Backend**:
+    -   You need to create a special configuration file.
+    -   In the `backend_mongo` folder, create a new file named exactly `.env`
+    -   Copy and paste the following text into that `.env` file:
+
+        # .env file
+
+        # MongoDB Connection URI
+        # Replace 'your_database_name' with a name for your database, e.g., 'menstrual_app_db'
+        MONGO_URI=mongodb://localhost:27017/menstrual_app_db
+
+        # Server Port
+        PORT=3000
+
+        # Secret key for JWT or other cryptographic functions
+        SECRET_KEY=averylongandsecretkeythatissecure
+
+6.  **Start the Backend Server**:
+    -   In the same terminal, type this command and press Enter:
+        `npm run dev`
+    -   You should see a message like "Server is running on port 3000" and "MongoDB connected".
+    -   Keep this terminal running. If you close it, the backend will stop.
+
+
+PART 3: SET UP AND RUN THE ANDROID APP
+
+Now that the backend server is running, you can run the Android app.
+
+1.  **Find Your Computer's IP Address**:
+    -   The Android app (especially on a real phone) needs to know your computer's network address to connect to the backend.
+    -   On Windows: Open Command Prompt (not in Android Studio) and type `ipconfig`. Look for the "IPv4 Address" under your Wi-Fi or Ethernet adapter. It will look something like `192.168.1.5`.
+    -   On Mac/Linux: Open a terminal and type `ifconfig` or `ip addr`. Look for the "inet" address.
+
+2.  **Update the IP Address in the Android App**:
+    -   In Android Studio, find the file where the backend URL is defined (it's often in a file like `Constants.kt`, `ApiService.kt`, or `NetworkClient.kt`).
+    -   Change the base URL from `http://localhost:3000/` or `http://127.0.0.1:3000/` to use your IP address. For example:
+        `http://192.168.1.5:3000/`
+    -   **IMPORTANT**: If you are using an Android Emulator, you can use the special address `http://10.0.2.2:3000/` which points from the emulator to your computer's localhost.
+
+3.  **Run the App**:
+    -   Make sure you have a device selected (either an emulator or a physical phone connected via USB with debugging enabled).
+    -   Click the green 'Run' button (a triangle icon) at the top of Android Studio.
+    -   The app should install and launch on your device/emulator.
+
+    -   **If using a physical phone**: Make sure your phone is connected to the SAME Wi-Fi network as your computer.
+
+You are all set! The app should now be able to communicate with the backend server running on your computer.

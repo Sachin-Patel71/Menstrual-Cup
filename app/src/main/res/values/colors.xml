@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#1a0a2e</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="purple_secondary">#2d1b69</color>
+    <color name="purple_tertiary">#44318d</color>
+    <color name="pink_accent">#e91e8c</color>
+    <color name="pink_primary">#e91e8c</color>
+    <color name="pink_light">#ff6bb5</color>
+    <color name="pink_primary_container">#4d0b2e</color>
+    <color name="pink_on_primary_container">#ffcce0</color>
+    <color name="purple_light">#c4b5fd</color>
+    <color name="white">#ffffff</color>
+    <color name="card_bg">#1A1A2E</color>
+    <color name="card_border">#2A2A4A</color>
+    <color name="text_secondary">#9ca3af</color>
+    <color name="error_red">#ef4444</color>
+    <color name="success_green">#22c55e</color>
+    <color name="orange_warning">#ff9500</color>
+    <color name="transparent_white_08">#14FFFFFF</color>
+    <color name="transparent_white_15">#26FFFFFF</color>
+    <color name="transparent_pink">#1Ae91e8c</color>
+    <color name="surface_primary">#1A1A2E</color>
+    <color name="surface_accent">#4D0B2E</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_muted">#C4B5FD</color>
+    <color name="nav_item_inactive">#99FFFFFF</color>
+</resources>
